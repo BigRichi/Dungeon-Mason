@@ -1,0 +1,105 @@
+.export-panel {
+  padding: 1.5rem;
+}
+
+.export-panel h3 {
+  margin-bottom: 1.5rem;
+  color: #2c3e50;
+  font-size: 1.25rem;
+}
+
+.export-section {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.export-section:last-child {
+  border-bottom: none;
+}
+
+.export-section h4 {
+  margin-bottom: 0.75rem;
+  color: #2c3e50;
+  font-size: 0.95rem;
+}
+
+.export-section label {
+  display: block;
+  font-size: 0.9rem;
+}
+
+.export-section select {
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+.export-section input[type="checkbox"] {
+  margin-right: 0.5rem;
+}
+
+.export-hint {
+  font-size: 0.8rem;
+  color: #666;
+  margin-top: 0.5rem;
+  font-style: italic;
+}
+
+.export-disabled-message {
+  color: #999;
+  font-style: italic;
+  margin-top: 1rem;
+}
+
+.export-files-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.export-files-list li {
+  padding: 0.5rem;
+  background-color: #f5f5f5;
+  margin-bottom: 0.5rem;
+  border-radius: 4px;
+  font-family: monospace;
+  font-size: 0.85rem;
+}
+
+.export-button {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.export-info ol {
+  margin: 0;
+  padding-left: 1.25rem;
+  font-size: 0.85rem;
+}
+
+.export-info ol li {
+  margin-bottom: 0.5rem;
+}
+
+.export-info code {
+  background-color: #f5f5f5;
+  padding: 0.125rem 0.25rem;
+  border-radius: 2px;
+  font-size: 0.8rem;
+}
+
+.export-stats p {
+  margin: 0.5rem 0;
+  font-size: 0.85rem;
+}
+
+.export-stats code {
+  background-color: #f5f5f5;
+  padding: 0.125rem 0.25rem;
+  border-radius: 2px;
+  font-size: 0.8rem;
+  word-break: break-all;
+}

@@ -1,0 +1,80 @@
+.viewport-renderer {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.dungeon-canvas {
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+
+.viewport-controls {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  display: flex;
+  gap: 0.5rem;
+  background-color: white;
+  padding: 0.5rem;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  align-items: center;
+}
+
+.viewport-controls button {
+  padding: 0.25rem 0.75rem;
+  font-size: 1.25rem;
+  min-width: 2rem;
+}
+
+.viewport-controls span {
+  font-size: 0.9rem;
+  font-weight: 500;
+  min-width: 50px;
+  text-align: center;
+}
+
+.room-details {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background-color: white;
+  padding: 1rem;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  min-width: 200px;
+}
+
+.room-details h4 {
+  margin-bottom: 0.75rem;
+  color: #2c3e50;
+}
+
+.room-details p {
+  margin: 0.25rem 0;
+  font-size: 0.85rem;
+}
+
+.level-stats {
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+  background-color: white;
+  padding: 1rem;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  min-width: 200px;
+}
+
+.level-stats h4 {
+  margin-bottom: 0.75rem;
+  color: #2c3e50;
+  font-size: 0.9rem;
+}
+
+.level-stats p {
+  margin: 0.25rem 0;
+  font-size: 0.8rem;
+}
